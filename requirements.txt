@@ -3,3 +3,7 @@ opencv-python
 numpy
 gTTS
 pygame
+ultralytics
+pandas
+tqdm
+seaborn
