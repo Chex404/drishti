@@ -6,4 +6,4 @@ def get_direction(x1, x2, frame_width):
     elif center_x > 2 * frame_width / 3:
         return "right"
     else:
-        return "center"
+        return "ahead"
