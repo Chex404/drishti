@@ -40,6 +40,19 @@ Many existing assistive solutions are:
 
 ---
 
+## Object Selection Strategy
+
+To reduce cognitive and auditory overload, Drishti announces only **navigation-relevant objects** by default (e.g., people, chairs, large obstacles).
+
+This is an intentional design decision that prioritizes:
+- Clarity over completeness
+- Fewer but meaningful alerts
+- Better usability in real-time scenarios
+
+The set of detected objects can be easily extended by modifying a single configuration variable in the code.
+
+---
+
 ## System Architecture
 
 ```mermaid
@@ -51,6 +64,26 @@ graph TD
     E --> F[Direction Estimation]
     F --> G[Multilingual Audio Feedback]
 ```
+
+---
+
+## Assumptions & Limitations
+
+- Uses a single monocular webcam (no depth sensor)
+- Distance estimation is heuristic and intended for **relative proximity awareness**, not precise measurement
+- Designed as a **technical exploration and learning prototype**, not a deployable assistive solution
+- Performance may vary based on lighting conditions and camera placement
+- Not a replacement for mobility aids such as a white cane or guide dog
+
+---
+
+## Future Improvements
+
+- External configuration files for thresholds and object priorities
+- Improved depth estimation using monocular depth models
+- Mobile or edge-device deployment
+- Additional language support
+- User studies with accessibility communities
 
 ---
 
@@ -101,10 +134,13 @@ pip install -r requirements.txt
 python src/main.py
 ```
 
-Press q to exit the application
+Press `q` to exit the application
 
 -----
 
 ## License
 
 This project is licensed under the MIT License. See the `LICENSE` file for more details.
+
+----
+----
