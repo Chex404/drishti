@@ -15,7 +15,7 @@ The system prioritizes **navigation-relevant objects** and communicates their **
 - Multilingual audio feedback (**English & Hindi**)
 - Intelligent suppression of repeated announcements
 - Modular, extensible Python codebase
-- Runs fully offline after initial model download
+- Object detection runs on your own machine; the voice alerts need internet because they use Google Text-to-Speech (gTTS)
 
 ---
 
